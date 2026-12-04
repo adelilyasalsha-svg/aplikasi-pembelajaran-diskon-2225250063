@@ -1,11 +1,12 @@
 
 {
   "name": "DISKOMAT - Diskon Matematika",
-  "short_name": "DISKOMAT",
-  "description": "Aplikasi Pembelajaran Diskon Matematika",
+  "short_name": "Diskomat",
+  "description": "Aplikasi Pembelajaran Matematika Materi Diskon",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#E9DDF8",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
   "theme_color": "#E9DDF8",
   "icons": [
     {

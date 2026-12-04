@@ -6,14 +6,16 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   plugins: [
     react(),
+
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['anak-smp.png'],
+
       manifest: {
-        name: 'Belajar Diskon',
-        short_name: 'Belajar Diskon',
-        description: 'Media Pembelajaran Matematika Materi Diskon',
-        theme_color: '#6c63ff',
+        name: 'DISKOMAT - Diskon Matematika',
+        short_name: 'Diskomat',
+        description: 'Aplikasi Pembelajaran Matematika Materi Diskon',
+        theme_color: '#E9DDF8',
         background_color: '#ffffff',
         display: 'standalone',
         orientation: 'portrait',

@@ -5741,3 +5741,256 @@ h3,
 .assistant-chat .assistant-message.assistant-bot {
   align-self: flex-start !important;
 }
+
+/* ======================================
+   PERBAIKAN RESPONSIVE DISKOMAT
+   ====================================== */
+
+/* Halaman identitas */
+.welcome-section {
+  min-height: 0 !important;
+  padding: 24px 16px !important;
+  gap: 20px !important;
+}
+
+.welcome-form-card {
+  width: 100%;
+  max-width: 620px;
+  padding: 28px;
+}
+
+.welcome-form-card form {
+  gap: 14px;
+}
+
+.welcome-note {
+  margin-top: 16px;
+}
+
+/* Halaman asisten */
+.assistant-chat {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto !important;
+  padding: 22px;
+}
+
+.assistant-log {
+  min-height: 280px;
+  max-height: 55vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.assistant-message {
+  max-width: 90% !important;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.assistant-form {
+  align-items: stretch;
+}
+
+.assistant-input {
+  min-width: 0;
+}
+
+/* Tombol musik tidak menutupi konten */
+.tombol-musik {
+  top: auto !important;
+  right: 12px !important;
+  bottom: 18px !important;
+  padding: 10px 15px !important;
+  font-size: 12px !important;
+  z-index: 1000;
+}
+
+/* Tampilan tablet dan HP */
+@media (max-width: 768px) {
+  .main-content {
+    width: 94%;
+    min-height: 0;
+    margin: 8px auto 25px;
+  }
+
+  .welcome-section {
+    padding: 12px 0 20px !important;
+    gap: 16px !important;
+  }
+
+  .welcome-content h1 {
+    font-size: clamp(35px, 9vw, 46px);
+    margin: 10px 0;
+  }
+
+  .welcome-description {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .welcome-points {
+    margin-top: 12px;
+    gap: 7px;
+  }
+
+  .welcome-points div {
+    padding: 8px 10px;
+  }
+
+  .welcome-students {
+    margin-top: 10px;
+  }
+
+  .welcome-students img {
+    height: 170px;
+  }
+
+  .welcome-form-card {
+    max-width: 100%;
+    padding: 20px 17px;
+    border-radius: 22px;
+  }
+
+  .form-icon {
+    width: 45px;
+    height: 45px;
+    margin-bottom: 10px;
+    font-size: 23px;
+  }
+
+  .welcome-form-card h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+  }
+
+  .form-description {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  .welcome-form-card form {
+    gap: 12px;
+  }
+
+  .form-group {
+    gap: 6px;
+  }
+
+  .form-group input {
+    height: 46px;
+  }
+
+  .welcome-form-card form .primary-button {
+    min-height: 47px;
+  }
+
+  .welcome-note {
+    margin-top: 13px;
+    font-size: 10px;
+  }
+
+  .main-footer {
+    padding: 14px 10px;
+  }
+
+  /* Asisten Belajar */
+  .assistant-chat {
+    padding: 15px !important;
+    border-radius: 18px !important;
+  }
+
+  .assistant-header {
+    gap: 10px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .assistant-title {
+    font-size: 19px !important;
+  }
+
+  .assistant-subtitle {
+    font-size: 12px !important;
+  }
+
+  .assistant-phase {
+    padding: 12px !important;
+    margin-bottom: 12px !important;
+    font-size: 12px;
+  }
+
+  .assistant-log {
+    min-height: 240px;
+    max-height: 52vh;
+    padding: 12px !important;
+    gap: 12px !important;
+  }
+
+  .assistant-message {
+    max-width: 96% !important;
+    padding: 11px 13px !important;
+  }
+
+  .assistant-message p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+  }
+
+  .assistant-form {
+    gap: 8px !important;
+  }
+
+  .assistant-input {
+    font-size: 13px !important;
+    padding: 12px !important;
+  }
+
+  .assistant-send {
+    padding: 11px 15px !important;
+  }
+
+  .assistant-controls {
+    margin-top: 12px;
+  }
+}
+
+/* HP kecil */
+@media (max-width: 480px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .menu-card {
+    min-height: 175px;
+    padding: 12px;
+  }
+
+  .menu-card h3 {
+    font-size: 17px;
+  }
+
+  .menu-card p {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .assistant-form {
+    flex-wrap: nowrap !important;
+  }
+
+  .assistant-input {
+    width: auto !important;
+    flex: 1 1 auto !important;
+  }
+
+  .assistant-send {
+    width: auto !important;
+    flex: 0 0 auto !important;
+  }
+
+  .tombol-musik {
+    right: 10px !important;
+    bottom: 12px !important;
+  }
+}
